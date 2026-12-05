@@ -23,7 +23,7 @@ I build software that runs close to its user: a desktop app that shows its evide
 <table>
   <tr>
     <td align="center" width="50%">
-      <img src="https://raw.githubusercontent.com/Akamarucodes/Eye-animations/main/docs/screenshots/single-full.jpg" width="420" alt="An eye written entirely out of words"><br>
+      <img src="https://raw.githubusercontent.com/Akamarucodes/Eye-animations/main/docs/screenshots/twin-colour.jpg" width="420" alt="Two eyes written entirely out of words"><br>
       <sub><b>Eye Animations</b></sub>
     </td>
     <td align="center" width="50%">
