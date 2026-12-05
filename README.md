@@ -15,13 +15,23 @@ I build software that runs close to its user: a desktop app that shows its evide
 
 ## Gallery
 
-### Escanor
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Akamarucodes/Escanor/main/docs/screenshots/chat.png" width="520" alt="Escanor chat screen with the orb and message box"><br>
+  <sub><b>Escanor</b>: the chat screen</sub>
+</p>
 
-![Escanor chat screen with the orb and message box](https://raw.githubusercontent.com/Akamarucodes/Escanor/main/docs/screenshots/chat.png)
-
-| Eye Animations | Lily Point-Lines |
-|---|---|
-| ![Single-eye and twin-eye word animations](https://raw.githubusercontent.com/Akamarucodes/Eye-animations/main/previews/eyes-overview.jpg) | ![Lily bouquet drawn from points and lines](https://raw.githubusercontent.com/Akamarucodes/Lily-animation/main/previews/lily-point-lines.jpg) |
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="https://raw.githubusercontent.com/Akamarucodes/Eye-animations/main/docs/screenshots/single-full.jpg" width="420" alt="An eye written entirely out of words"><br>
+      <sub><b>Eye Animations</b></sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="https://raw.githubusercontent.com/Akamarucodes/Lily-animation/main/docs/screenshots/centre.jpg" width="420" alt="A lily bouquet drawn from points and lines"><br>
+      <sub><b>Lily Point-Lines</b></sub>
+    </td>
+  </tr>
+</table>
 
 ## Toolbox
 
