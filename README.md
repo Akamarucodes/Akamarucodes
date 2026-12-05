@@ -2,7 +2,7 @@
 
 ## Hi, I'm Akamarucodes
 
-I build software that runs close to its user: a desktop app that shows its evidence before it acts, an Android assistant backed by a model on my own Mac, and artworks drawn entirely in code.
+I build software that runs close to its user: a desktop app that shows its evidence before it acts, an Android assistant backed by a new idea, and artworks drawn entirely in code.
 
 ## Featured projects
 
